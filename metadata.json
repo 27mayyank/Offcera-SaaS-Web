@@ -1,0 +1,6 @@
+{
+  "name": "Offcera SaaS Landing Page",
+  "description": "Offcera is an all-in-one customizable enterprise business operations platform by Codecera covering CRM, HRMS, ERP, Finance, Support, and Workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
